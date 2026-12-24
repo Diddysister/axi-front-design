@@ -29,7 +29,9 @@
 
 ## 安装
 
-将 `SKILL.md` 放到你的 Claude Code skills 目录：
+如果想先不装本地环境直接看效果，可以先[在浏览器里直接运行 axi-front-design](https://socialistic.ai/zh/skill/axi-front-design-c9836d?utm_source=github&utm_medium=readme&utm_campaign=20261223-year-end-seasonal-needs-tools&utm_content=hyperlink)（免本地配置，直接跑出多套 HTML 风格预览）。
+
+本地安装只需将 `SKILL.md` 放到你的 Claude Code skills 目录：
 
 ```
 skills/
@@ -120,7 +122,9 @@ MIT
 
 ### Install
 
-Drop `SKILL.md` into your `skills/axi-front-design/` folder and register it in `.claude/settings.json`.
+To try the workflow without local setup first, you can [run axi-front-design directly in your browser](https://socialistic.ai/en/skill/axi-front-design-c9836d?utm_source=github&utm_medium=readme&utm_campaign=20261223-year-end-seasonal-needs-tools&utm_content=hyperlink).
+
+For local Claude Code setup, drop `SKILL.md` into your `skills/axi-front-design/` folder and register it in `.claude/settings.json`.
 
 ### Invoke
 
